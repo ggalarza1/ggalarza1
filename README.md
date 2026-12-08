@@ -11,6 +11,7 @@
 
 - 💻 I’m currently learning **Web3, Chainanalysis, Blockchain, Python, Machine Learning and Cryptography.**
 - 👩🏻‍💻 Let's connect. Follow me on X **[G_Galarza1](https://x.com/G_Galarza1)**
+- Actually, Let's connect in Nostr - That's the best place in the internet. **[Gaby](https://ditto.pub/npub13epuyww8tm6h9vk7q5938s4yzjhfax924vcs5zqzl7uy5faewe3sevx4ln)**
 - 🏃🏻‍♀️ Ask me about **marathons.**
 
 </h4>
